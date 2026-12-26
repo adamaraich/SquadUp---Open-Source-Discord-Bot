@@ -1,0 +1,13 @@
+{
+  "name": "squadup",
+  "version": "1.0.0",
+  "description": "One-click team sign-ups for Discord",
+  "license": "MIT",
+  "type": "module",
+  "engines": {"node": ">=22.16.0"},
+  "scripts": {
+    "start": "node --env-file-if-exists=.env bot.js",
+    "test": "node --test"
+  },
+  "dependencies": {"discord.js": "14.28.1"}
+}
